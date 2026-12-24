@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "versao": "1.1.0",
-  "commit": "e942182653f4f06b60b2ef6e08e87150a67fa941",
-  "arquivo": "gerenciador-solicitacoes-v1.1.0.exe",
-  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.1.0/gerenciador-solicitacoes-v1.1.0.exe",
-  "tamanho_bytes": 14500864,
-  "sha256": "bdf4b0af985a729d718a672671d4508ee67e98d58f406a3d00a716bc8759ef3a",
-  "notas": "Modo compacto na bandeja com popup e som, caso sucinto, métricas por período e design moderno."
+  "versao": "1.1.1",
+  "commit": "d2b70ddadf74cc57ea5d8d754fe5e248e998544a",
+  "arquivo": "gerenciador-solicitacoes-v1.1.1.exe",
+  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.1.1/gerenciador-solicitacoes-v1.1.1.exe",
+  "tamanho_bytes": 14469632,
+  "sha256": "6d20eaafc33a82f11fee331030babb4c374f5164d2e8886afb360386f819c3d4",
+  "notas": "Kanban compacto sobe com som ao chegar e-mail novo na bandeja, expandir centralizado, volta das métricas, anexos no fim do corpo e alerta lido fora dos pendentes."
 }
