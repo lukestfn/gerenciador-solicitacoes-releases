@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "versao": "1.0.1",
-  "commit": "a355b815c1824903769e7c9f127495194ecc98c7",
-  "arquivo": "gerenciador-solicitacoes-v1.0.1.exe",
-  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.0.1/gerenciador-solicitacoes-v1.0.1.exe",
-  "tamanho_bytes": 14384640,
-  "sha256": "523fefc436d7719d5448313c50715dfc65dcbe25a922b7867d9ef44c460f59e8",
-  "notas": "Correção da abertura do banco local e remoção do bloco Envio/Trello da tela, mantendo a métrica de rastreio."
+  "versao": "1.0.2",
+  "commit": "47005f3955ad5d9bbd628fd61894fb8ffaeb60fd",
+  "arquivo": "gerenciador-solicitacoes-v1.0.2.exe",
+  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.0.2/gerenciador-solicitacoes-v1.0.2.exe",
+  "tamanho_bytes": 14341632,
+  "sha256": "def6594ce21a221a419af06e79ffc13d072b2374e00215d5a98361a4815d3bef",
+  "notas": "Remove a restrição de permissão que bloqueava o banco local e repara o acesso aos dados existentes."
 }
