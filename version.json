@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "versao": "1.0.2",
-  "commit": "47005f3955ad5d9bbd628fd61894fb8ffaeb60fd",
-  "arquivo": "gerenciador-solicitacoes-v1.0.2.exe",
-  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.0.2/gerenciador-solicitacoes-v1.0.2.exe",
-  "tamanho_bytes": 14341632,
-  "sha256": "def6594ce21a221a419af06e79ffc13d072b2374e00215d5a98361a4815d3bef",
-  "notas": "Remove a restrição de permissão que bloqueava o banco local e repara o acesso aos dados existentes."
+  "versao": "1.1.0",
+  "commit": "e942182653f4f06b60b2ef6e08e87150a67fa941",
+  "arquivo": "gerenciador-solicitacoes-v1.1.0.exe",
+  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.1.0/gerenciador-solicitacoes-v1.1.0.exe",
+  "tamanho_bytes": 14500864,
+  "sha256": "bdf4b0af985a729d718a672671d4508ee67e98d58f406a3d00a716bc8759ef3a",
+  "notas": "Modo compacto na bandeja com popup e som, caso sucinto, métricas por período e design moderno."
 }
