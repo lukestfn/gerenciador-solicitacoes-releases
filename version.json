@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "versao": "0.6.0",
-  "commit": "961e0617caf22fb14e563c9fa8bd49eb691e46a8",
-  "arquivo": "gerenciador-solicitacoes-v0.6.0.exe",
-  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v0.6.0/gerenciador-solicitacoes-v0.6.0.exe",
-  "tamanho_bytes": 13684224,
-  "sha256": "9a6483b165c074ef792e96fe7a181a86855cbdb1db1f1957b5f6c3ccb61bd988",
-  "notas": "Métricas e relatórios PDF/Excel por empresa, tipo, usuário e turno; autocompletar de contatos ao escrever e-mail."
+  "versao": "1.0.0",
+  "commit": "8089e1fe750b495313c2844c442646b3ec544de0",
+  "arquivo": "gerenciador-solicitacoes-v1.0.0.exe",
+  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v1.0.0/gerenciador-solicitacoes-v1.0.0.exe",
+  "tamanho_bytes": 14394880,
+  "sha256": "ade66dce5af5e7c3d935c2f9586087f2d44fa24d07ee87dfa9a99f31781a13ca",
+  "notas": "Etapa final: edição total, botão de log, design Kanban, backup criptografado e autor da geração pelo colaborador."
 }
