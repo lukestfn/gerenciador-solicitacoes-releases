@@ -1,1 +1,10 @@
-{"arquivo":"gerenciador-solicitacoes-v0.5.0.exe","commit":"f7a4905926fc58bc5266597cef153aefc72551a8","formato":1,"notas":"Automação com bandeja, iniciar com o Windows, notificações, modelos novos, leitura formatada e buscar atualizações.","sha256":"a4dad0d837cb7e8a2159d45421141046e06956b92b4ea67a36179badd39118b4","tamanho_bytes":12836864,"url":"https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v0.5.0/gerenciador-solicitacoes-v0.5.0.exe","versao":"0.5.0"}
+{
+  "formato": 1,
+  "versao": "0.6.0",
+  "commit": "961e0617caf22fb14e563c9fa8bd49eb691e46a8",
+  "arquivo": "gerenciador-solicitacoes-v0.6.0.exe",
+  "url": "https://github.com/lukestfn/gerenciador-solicitacoes-releases/releases/download/v0.6.0/gerenciador-solicitacoes-v0.6.0.exe",
+  "tamanho_bytes": 13684224,
+  "sha256": "9a6483b165c074ef792e96fe7a181a86855cbdb1db1f1957b5f6c3ccb61bd988",
+  "notas": "Métricas e relatórios PDF/Excel por empresa, tipo, usuário e turno; autocompletar de contatos ao escrever e-mail."
+}
